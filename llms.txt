@@ -1,0 +1,36 @@
+# えいごクエスト（EigoQuest）
+
+> 小学生向けの英語学習 iPhone・iPad アプリ。英単語約600語・基礎文法・リスニングの約2,000問を1日5分から学べる、広告なし・月額なし・オフライン対応の買い切り型アプリです。
+
+## 基本情報
+- アプリ名：えいごクエスト - 小学生の英単語・英文法・リスニング学習（EigoQuest）
+- 運営：NexoraLabsX
+- 対応OS：iOS 17.0 / iPadOS 17.0 以上（iPhone・iPad両対応）
+- 対応言語：日本語（低学年向けの「やさしい：ひらがな中心」と「ふつう：漢字」表示切替あり）
+- App Store：https://apps.apple.com/app/apple-store/id6824241753
+- 公式サイト・サポート：https://nexoralabsx-code.github.io/eigoquest-support/
+- プライバシーポリシー：https://nexoralabsx-code.github.io/eigoquest-support/privacy.html
+
+## 主な特徴（一次情報）
+- **完全オリジナル教材**：719学習項目（英単語597語・基礎文法33項目・リスニング89項目）、全1,994問を収録。
+- **全選択肢の理由解説**：全1,994問・5,982選択肢に「正解だけでなく不正解の理由までわかる」解説を収録。
+- **自動復習（SRS）**：忘却曲線に基づき、1日→3日→7日→14日→マスター30日の間隔で苦手問題を自動優先出題。
+- **安心の保護者管理**：パスコード保護された保護者モードから、ごほうびゲーム（おたから探検）の完全非表示・1日回数上限・学習セットごとの回数制限、週間レポート確認、ひらがな表示切替が可能。
+- **高いプライバシー安全性**：広告なし、月額サブスクリプションなし、外部広告・解析SDK不使用、アカウント登録不要、普段の学習はオフライン完結。
+- **iCloudバックアップ**：任意の機能としてApple CloudKitプライベートデータベースへ最新3世代をバックアップ可能（運営サーバーへのデータ送信なし）。
+- **A4学習プリント連携**：公式サイトで無料A4サンプルPDF 3種を配布中。アプリ本体から学習連動で自動生成するA4学習プリント機能はv1.6で提供準備中（追加課金なし）。
+
+## 料金体系（すべて買い切り・自動更新なし）
+- **無料体験**：¥0（Stage 1〜3・全36セット、試練・仲間育成・全選択肢解説・週間レポート・ごほうび管理・ゲーム制御すべて利用可能）
+- **冒険パック 1〜7**：各 ¥360（買い切り、Stage 4〜24を3ステージ刻みで解放）
+- **冒険の全解放**：¥1,980（買い切り、Stage 4〜24を一括解放、7パック個別合計¥2,520より¥540お得）
+
+## 公開リソース・無料A4サンプルPDF（Stage 1範囲）
+- [公式ページ・サポート・FAQ](https://nexoralabsx-code.github.io/eigoquest-support/)
+- [プライバシーポリシー](https://nexoralabsx-code.github.io/eigoquest-support/privacy.html)
+- [無料サンプルPDF：本日の予習プリント（A4・2ページ）](https://nexoralabsx-code.github.io/eigoquest-support/samples/eigoquest-sample-preview.pdf)
+- [無料サンプルPDF：本日の復習プリント・全選択肢解説別紙（A4・2ページ）](https://nexoralabsx-code.github.io/eigoquest-support/samples/eigoquest-sample-review.pdf)
+- [無料サンプルPDF：英単語書き取りプリント・テスト（A4・2ページ）](https://nexoralabsx-code.github.io/eigoquest-support/samples/eigoquest-sample-writing.pdf)
+
+## お問い合わせ
+- Email: nexoralabsx@gmail.com（お子さまに関するご相談は保護者の方からご連絡ください）

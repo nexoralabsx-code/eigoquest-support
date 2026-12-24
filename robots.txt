@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nexoralabsx-code.github.io/eigoquest-support/sitemap.xml
