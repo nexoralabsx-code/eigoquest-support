@@ -30,8 +30,11 @@
 - **冒険パック 1〜7**：各 ¥360（買い切り、Stage 4〜24を3ステージ刻みで解放）
 - **冒険の全解放**：¥1,980（買い切り、Stage 4〜24を一括解放、7パック個別合計¥2,520より¥540お得）
 
-## 公開リソース・無料A4サンプルPDF（Stage 1範囲）
+## 公開リソース・学習ガイド・無料A4サンプルPDF（Stage 1範囲）
 - [公式ページ・サポート・FAQ](https://nexoralabsx-code.github.io/eigoquest-support/)
+- [ガイド：小学生向け 無料A4英語プリント（PDF 3種）と家庭学習の進め方](https://nexoralabsx-code.github.io/eigoquest-support/guides/free-a4-worksheets.html)
+- [ガイド：広告なし・買い切りの小学生英語アプリの選び方（保護者チェックリスト）](https://nexoralabsx-code.github.io/eigoquest-support/guides/no-ads-kids-english-app.html)
+- [ガイド：小学生が覚えたい基本英単語597語・基礎文法33項目・リスニングの進め方](https://nexoralabsx-code.github.io/eigoquest-support/guides/elementary-english-600-words.html)
 - [プライバシーポリシー](https://nexoralabsx-code.github.io/eigoquest-support/privacy.html)
 - [無料サンプルPDF：本日の予習プリント（A4・2ページ）](https://nexoralabsx-code.github.io/eigoquest-support/samples/eigoquest-sample-preview.pdf)
 - [無料サンプルPDF：本日の復習プリント・全選択肢解説別紙（A4・2ページ）](https://nexoralabsx-code.github.io/eigoquest-support/samples/eigoquest-sample-review.pdf)
